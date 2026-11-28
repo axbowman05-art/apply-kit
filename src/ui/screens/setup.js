@@ -131,7 +131,14 @@ window.Screens.setup = (() => {
           h('div.row', { style: 'margin-top:12px' }, h('select', { id: 'addstate' }, h('option', { value: '' }, 'Add a state…'),
             'AL AK AZ AR CA CO CT DE DC FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY'.split(' ').map(s => h('option', { value: s }, s))),
             h('button.btn', { onclick: () => { const s = preview.querySelector('#addstate').value; if (s && !f.include.states.includes(s)) { f.include.states.push(s); f.anywhere = false; drawPreview(unknown); } } }, 'Add'),
-            h('label', h('input', { type: 'checkbox', checked: f.remote, onchange: e => { f.remote = e.target.checked; } }), ' Remote jobs are OK')),
+            h('label', h('input', { type: 'checkbox', checked: f.remote, onchange: e => { f.remote = e.target.checked; } }), ' Remote jobs are OK'),
+            // One click for "anywhere in the US" (a friend typed "everything" and got almost nothing, 2026-11-27).
+            h('label', h('input', { type: 'checkbox', checked: f.anywhere, onchange: e => {
+              f.anywhere = e.target.checked;
+              if (f.anywhere) { f.include.states = []; f.include.cities = []; area.value = 'Anywhere in the US'; p.location.text = area.value; }
+              else if (area.value === 'Anywhere in the US') { area.value = ''; p.location.text = ''; } // don't leave text saying the opposite
+              drawPreview(f.anywhere ? [] : unknown);
+            } }), ' Anywhere in the US')),
           h('p.small.muted', 'Jobs with unclear locations (like "Multiple locations") are always shown so you don\'t miss them.'));
       }
       // Parse only after an edit; Save/Next wait for the latest parse (pendingLoc) so nothing typed is lost.

@@ -7,9 +7,12 @@ const { norm } = require('../core/norm');
 
 const KEEP_OPEN = new Set(['ready', 'needs_you']);
 const UNSUPPORTED = { kind: 'unsupported', detail: "Apply Kit can't fill this kind of application site. Open it and apply yourself." };
+// Every ready / needs-you tab stays open until the user submits it. A big "Select all" kept dozens of heavy
+// application tabs open and ran a friend's computer out of memory (2026-11-27): stop opening new ones at this many.
+const MAX_OPEN_TABS = 5;
 const short = e => String((e && e.message) || e).split('\n')[0].slice(0, 200);
 
-function createEngine({ store, adapters, launch, emit = () => {}, ctxFor = () => ({}), watch = watchForConfirmation, confirmed = isConfirmed }) {
+function createEngine({ store, adapters, launch, emit = () => {}, ctxFor = () => ({}), watch = watchForConfirmation, confirmed = isConfirmed, maxOpen = MAX_OPEN_TABS }) {
   let browser = null, stopping = false;
   const tabs = new Map(); // jobId -> page
 
@@ -43,8 +46,17 @@ function createEngine({ store, adapters, launch, emit = () => {}, ctxFor = () =>
     store.write('profile', p);
   }
 
-  function markApplied(id, note = 'You submitted it') {
+  // A tab leaves the open-tab count when its job is submitted or skipped, so close it too (after a moment, so the
+  // thank-you page can be seen); otherwise "fill the next ones" would keep piling up tabs. Codex review 2026-11-27.
+  function release(id, delayMs) {
+    const p = tabs.get(id);
     tabs.delete(id);
+    if (!isOpen(p)) return;
+    const t = setTimeout(() => { if (![...tabs.values()].includes(p)) p.close().catch(() => {}); }, delayMs);
+    t.unref?.();
+  }
+  function markApplied(id, note = 'You submitted it') {
+    release(id, 15000);
     return update(id, { status: 'applied', appliedAt: new Date().toISOString(), needs: [] }, note);
   }
 
@@ -153,7 +165,9 @@ function createEngine({ store, adapters, launch, emit = () => {}, ctxFor = () =>
   // One batch at a time: a second "Fill" while one is working joins its queue (double-clicks are harmless,
   // and a pending "Stop after this one" is not reset).
   let running = false;
-  const pending = []; // { id, mode }: each job keeps the mode it was asked for
+  const pending = [];
+  const openCount = () => [...tabs].filter(([, p]) => isOpen(p)).length;
+  const limit = () => { const open = openCount(); return { open, max: maxOpen, full: open >= maxOpen }; }; // { id, mode }: each job keeps the mode it was asked for
   async function run(jobIds, { mode = 'watch' } = {}) {
     const fresh = jobIds.filter(id => { const s = getJob(id)?.status; return s && s !== 'filling' && !pending.some(q => q.id === id); });
     for (const id of fresh) update(id, { status: 'queued' });
@@ -167,6 +181,10 @@ function createEngine({ store, adapters, launch, emit = () => {}, ctxFor = () =>
         const next = pending.shift();
         const job = getJob(next.id);
         if (!job || job.status !== 'queued') continue; // skipped/removed while waiting
+        if (openCount() >= maxOpen) { // too many tabs waiting on the user: the rest stay "queued" for "Fill the next ones"
+          emit('tabs-full', { open: openCount(), max: maxOpen, queued: pending.length + 1 });
+          break;
+        }
         await fillOne(job, next.mode);
       }
     } finally { pending.length = 0; running = false; emit('run-done', {}); }
@@ -194,8 +212,9 @@ function createEngine({ store, adapters, launch, emit = () => {}, ctxFor = () =>
   }
 
   return {
-    run, answerNeeds, refill, markApplied,
+    run, answerNeeds, refill, markApplied, limit,
     stop() { stopping = true; },
+    closeTab(id) { release(id, 0); },
     openTabs: () => [...tabs].filter(([, p]) => isOpen(p)).map(([id]) => id),
     async focus(id) {
       const p = tabs.get(id);
@@ -209,4 +228,4 @@ function createEngine({ store, adapters, launch, emit = () => {}, ctxFor = () =>
   };
 }
 
-module.exports = { createEngine };
+module.exports = { createEngine, MAX_OPEN_TABS };

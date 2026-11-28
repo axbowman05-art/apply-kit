@@ -4,7 +4,7 @@ const { contextBridge, ipcRenderer } = require('electron');
 
 const CHANNELS = ["profile.get", "profile.problems", "profile.save", "profile.parseResume", "profile.pickFile", "location.parse",
   "password.set", "password.has", "password.clear", "jobs.all", "jobs.list", "jobs.refresh", "boards.add", "jobs.skip", "jobs.restore", "jobs.toggleDream",
-  "fill.start", "fill.stop", "fill.running", "fill.focus", "fill.answer", "fill.refill", "handshake.signIn", "handshake.apply",
+  "fill.start", "fill.stop", "fill.running", "fill.focus", "fill.answer", "fill.refill", "fill.limit", "handshake.signIn", "handshake.apply",
   "settings.setBackground", "settings.setNotify", "app.version", "app.checkUpdates", "shell.openExternal", "shell.openScreenshot",
   "feedback.options", "feedback.open"];
 

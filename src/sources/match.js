@@ -6,6 +6,13 @@ function keywordsFor(search) {
   return [...new Set(keywords.map(keyword => keyword.toLowerCase()))];
 }
 
+// Whole-word, case-insensitive: "ic" matches "IC Design", not "Electric"; "mechanical" matches "Electro-Mechanical".
+function has(keyword, text) {
+  if (!keyword || !text) return false;
+  const escaped = keyword.replace(/[.*+?^$(){}|[\]\\]/g, '\\$&');
+  return new RegExp('(?<![a-z0-9])' + escaped + '(?![a-z0-9])', 'i').test(text);
+}
+
 function seasonsIn(text) {
   return (text.toLowerCase().match(/\b(?:summer|fall|autumn|spring|winter)\b/g) ?? [])
     .map(season => season === 'autumn' ? 'fall' : season);
@@ -37,13 +44,16 @@ function matchesSearch({ title = '', team = '' }, search) {
     return { ok: false, why: 'wrong year' };
   }
 
-  const inField = keywordsFor(search).some(keyword => {
-    if (!keyword) return false;
-    const escaped = keyword.replace(/[.*+?^$(){}|[\]\\]/g, '\\$&');
-    const pattern = new RegExp('(?<![a-z0-9])' + escaped + '(?![a-z0-9])', 'i');
-    return pattern.test(title) || pattern.test(team);
-  });
-  return inField ? { ok: true, why: 'match' } : { ok: false, why: 'not in your field' };
+  // The user's own keywords always win. Field-pack keywords are broad ("manufacturing", "test engineer"), so a
+  // title naming another field (software, analog, FPGA, data...) is dropped unless it also says e.g. "mechanical".
+  // Live 2026-11-27: the ME pack matched ~190 postings, nearly all chip/EE/software roles.
+  const pack = fields[search.fieldPack] || {};
+  const own = (search.keywords ?? []).map(k => k.toLowerCase());
+  if (own.some(k => has(k, title) || has(k, team))) return { ok: true, why: 'match' };
+  const inField = keywordsFor({ fieldPack: search.fieldPack }).some(k => has(k, title) || has(k, team));
+  if (!inField) return { ok: false, why: 'not in your field' };
+  if ((pack.exclude || []).some(k => has(k, title)) && !(pack.always || []).some(k => has(k, title))) return { ok: false, why: 'other field' };
+  return { ok: true, why: 'match' };
 }
 
 module.exports = { keywordsFor, matchesSearch };

@@ -52,7 +52,7 @@ window.Screens.review = (() => {
 
   async function draw() {
     dirty = false;
-    const [jobs, profile, running] = await Promise.all([api.jobs.all(), api.profile.get(), api.fill.running()]);
+    const [jobs, profile, running, limit] = await Promise.all([api.jobs.all(), api.profile.get(), api.fill.running(), api.fill.limit()]);
     const ready = jobs.filter(j => j.status === 'ready'), needs = jobs.filter(j => j.status === 'needs_you' || j.status === 'error');
     const filling = jobs.filter(j => j.status === 'filling' || (running && j.status === 'queued'));
     const waiting = running ? [] : jobs.filter(j => j.status === 'queued'); // left over after "Stop after this one"
@@ -60,8 +60,10 @@ window.Screens.review = (() => {
     clear(root).append(
       h('h1', 'Review'), h('p.sub', 'Nothing is sent until you click Submit yourself.'),
       filling.length ? h('div.banner.info', h('span.spinner'), ` Filling ${plural(filling.length)}…`, h('div.grow'), h('button.btn', { onclick: () => api.fill.stop() }, 'Stop after this one')) : null,
-      waiting.length ? h('div.banner.info', ` ${plural(waiting.length)} still waiting to be filled.`, h('div.grow'),
-        h('button.btn', { onclick: () => api.fill.start(waiting.map(j => j.id), profile.mode.background ? 'background' : 'watch') }, 'Fill them now')) : null,
+      // At most limit.max applications sit open at once (a big "Select all" used to crash computers, 2026-11-27).
+      waiting.length ? h('div.banner.info', h('div.grow', ` ${plural(waiting.length)} still waiting to be filled.`,
+          limit?.full ? h('div.small', `Apply Kit keeps at most ${limit.max} applications open at a time so your computer doesn't slow down. Submit or close some below, then fill the next ones.`) : null),
+        h('button.btn', { onclick: () => api.fill.start(waiting.map(j => j.id), profile.mode.background ? 'background' : 'watch') }, limit?.full ? 'Fill the next ones' : 'Fill them now')) : null,
       h('h2', `Ready to submit (${ready.length})`), ready.length ? ready.map(readyCard) : h('p.muted', 'Nothing waiting. Pick jobs on the Jobs page and click "Fill these".'),
       h('h2', `Needs you (${needs.length})`), needs.length ? needs.map(j => needsCard(j, profile)) : h('p.muted', 'Nothing needs you right now.'));
   }

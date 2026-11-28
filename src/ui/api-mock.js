@@ -58,7 +58,7 @@ if (!window.api) (() => {
     },
     fill: {
       start: (ids, mode) => { ids.forEach(id => { const j = jobs.find(x => x.id === id); j.status = 'queued'; emit('job', j); }); setTimeout(() => { ids.forEach(id => { const j = jobs.find(x => x.id === id); j.status = 'ready'; emit('job', j); }); emit('offer-background', {}); }, 1500); return ok(true); },
-      stop: () => ok(true), running: () => ok(false), focus: () => ok(true), refill: () => ok(true),
+      stop: () => ok(true), running: () => ok(false), limit: () => ok({ open: 0, max: 5, full: false }), focus: () => ok(true), refill: () => ok(true),
       answer: (id, answers) => { const j = jobs.find(x => x.id === id); j.status = 'ready'; j.needs = []; emit('job', j); return ok({ status: 'ready' }); },
     },
     handshake: { signIn: () => ok(true), apply: ids => { ids.forEach(id => { jobs.find(j => j.id === id).status = 'applied'; }); return ok(ids.map(id => ({ id, status: 'applied' }))); } },

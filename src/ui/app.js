@@ -31,6 +31,7 @@
 
   api.on('job', () => { refreshCounts(); window.Screens[current]?.onJob?.(); });
   api.on('run-done', () => { refreshCounts(); window.Screens[current]?.onJob?.(); }); // spinner off when a batch ends
+  api.on('tabs-full', () => window.Screens[current]?.onJob?.()); // Review shows "Fill the next ones"
   api.on('offer-background', () => window.Screens.jobs.offerBackground?.());
   api.on('error', e => UI.toast(e.message, 'bad'));
   api.on('goto', name => go(name)); // a clicked notification

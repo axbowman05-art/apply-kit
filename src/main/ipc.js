@@ -10,7 +10,7 @@ const { matchesSearch } = require('../sources/match');
 
 const CHANNELS = ['profile.get', 'profile.problems', 'profile.save', 'profile.parseResume', 'profile.pickFile', 'location.parse',
   'password.set', 'password.has', 'password.clear', 'jobs.all', 'jobs.list', 'jobs.refresh', 'boards.add', 'jobs.skip', 'jobs.restore', 'jobs.toggleDream',
-  'fill.start', 'fill.stop', 'fill.running', 'fill.focus', 'fill.answer', 'fill.refill', 'handshake.signIn', 'handshake.apply',
+  'fill.start', 'fill.stop', 'fill.running', 'fill.focus', 'fill.answer', 'fill.refill', 'fill.limit', 'handshake.signIn', 'handshake.apply',
   'settings.setBackground', 'settings.setNotify', 'app.version', 'app.checkUpdates', 'shell.openExternal', 'shell.openScreenshot',
   'feedback.options', 'feedback.open'];
 
@@ -124,7 +124,7 @@ function createApi(d) {
       store.write('boards', r.state);
       return { ok: true, company: board.company, count, already: !r.added };
     },
-    'jobs.skip': async id => setStatus(id, 'skipped', 'You skipped it'),
+    'jobs.skip': async id => { engine.closeTab?.(id); return setStatus(id, 'skipped', 'You skipped it'); }, // frees a tab slot
     'jobs.restore': async id => setStatus(id, 'new', 'Restored'),
     'jobs.toggleDream': async company => {
       const p = profile();
@@ -137,6 +137,7 @@ function createApi(d) {
     'fill.start': async (ids, mode = 'watch') => { engine.run(ids, { mode }).catch(e => d.emit?.('error', { message: 'Filling stopped: ' + e.message })); return true; },
     'fill.stop': async () => { engine.stop(); return true; },
     'fill.running': async () => !!engine.running,
+    'fill.limit': async () => engine.limit(),
     'fill.focus': async id => engine.focus(id),
     'fill.answer': async (id, answers) => engine.answerNeeds(id, answers, { mode: profile().mode.background ? 'background' : 'watch' }),
     'fill.refill': async id => engine.refill(id, { mode: profile().mode.background ? 'background' : 'watch' }),

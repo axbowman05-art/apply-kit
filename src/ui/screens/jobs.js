@@ -44,8 +44,11 @@ window.Screens.jobs = (() => {
           onchange: async e => { await api.settings.setBackground(e.target.checked); ctx.profile.mode.background = e.target.checked; drawActions(); } }),
         ' Fill in the background'),
       h('button.btn.primary.big', { disabled: !picked.size, onclick: async e => {
+        const { open = 0, max = 5 } = (await api.fill.limit()) || {};
         await busy(e.target, () => api.fill.start([...picked], mode));
-        toast(mode === 'watch' ? `Filling ${picked.size} in a browser window you can watch. Nothing gets submitted — you'll click Submit yourself on the Review page.` : `Filling ${picked.size} in the background. Check Review when they're done.`, 'info');
+        const now = Math.max(0, Math.min(picked.size, max - open)); // the rest wait on Review until tabs free up
+        const later = picked.size > now ? ` The other ${picked.size - now} wait on Review — Apply Kit keeps at most ${max} open at a time.` : '';
+        toast(mode === 'watch' ? `Filling ${now} in a browser window you can watch. Nothing gets submitted — you'll click Submit yourself on the Review page.${later}` : `Filling ${now} in the background. Check Review when they're done.${later}`, 'info');
         picked.clear(); load();
       } }, `Fill these (${picked.size})`));
   }
