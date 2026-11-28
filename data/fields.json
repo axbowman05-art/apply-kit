@@ -1,0 +1,17 @@
+{
+  "mechanical-engineering": {
+    "label": "Mechanical Engineering",
+    "keywords": [
+      "mechanical", "manufacturing", "design engineer", "product design",
+      "thermal", "structures", "structural", "propulsion", "mechatronics",
+      "hardware", "test engineer", "quality engineer", "process engineer", "cad"
+    ]
+  },
+  "accounting-finance": {
+    "label": "Accounting & Finance",
+    "keywords": [
+      "accounting", "audit", "assurance", "tax", "finance", "financial",
+      "treasury", "fp&a", "controller"
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+ "total": 808,
+ "jobPostings": [
+  {
+   "title": "Manager, International Logistics",
+   "externalPath": "/job/US-Minnesota-Maplewood/Manager--International-Logistics_R01171915",
+   "locationsText": "US, Minnesota, Maplewood",
+   "postedOn": "Posted 30+ Days Ago",
+   "remoteType": "On-site",
+   "bulletFields": [
+    "R01171915"
+   ]
+  },
+  {
+   "title": "International Transportation Analyst",
+   "externalPath": "/job/US-Minnesota-Maplewood/International-Transportation-Analyst_R01173091",
+   "locationsText": "US, Minnesota, Maplewood",
+   "postedOn": "Posted 12 Days Ago",
+   "remoteType": "On-site",
+   "bulletFields": [
+    "R01173091"
+   ]
+  },
+  {
+   "title": "International Transportation Analyst",
+   "externalPath": "/job/PH-Taguig/International-Transportation-Analyst_R01173646",
+   "locationsText": "PH, Taguig",
+   "postedOn": "Posted Yesterday",
+   "remoteType": "On-site",
+   "bulletFields": [
+    "R01173646"
+   ]
+  }
+ ]
+}

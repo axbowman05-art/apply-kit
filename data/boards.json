@@ -1,0 +1,1263 @@
+[
+ {
+  "company": "3M",
+  "ats": "workday",
+  "host": "3m.wd1.myworkdayjobs.com",
+  "tenant": "3m",
+  "site": "Search",
+  "fields": [
+   "mechanical-engineering",
+   "accounting-finance"
+  ]
+ },
+ {
+  "company": "ABB",
+  "ats": "workday",
+  "host": "abb.wd3.myworkdayjobs.com",
+  "tenant": "abb",
+  "site": "external_career_page",
+  "fields": [
+   "mechanical-engineering",
+   "accounting-finance"
+  ]
+ },
+ {
+  "company": "Abbott",
+  "ats": "workday",
+  "host": "abbott.wd5.myworkdayjobs.com",
+  "tenant": "abbott",
+  "site": "abbottcareers",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "Agility Robotics",
+  "ats": "greenhouse",
+  "slug": "agilityrobotics",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "AIG",
+  "ats": "workday",
+  "host": "aig.wd1.myworkdayjobs.com",
+  "tenant": "aig",
+  "site": "early_careers",
+  "fields": [
+   "accounting-finance"
+  ]
+ },
+ {
+  "company": "Albedo",
+  "ats": "greenhouse",
+  "slug": "albedo",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "Anduril",
+  "ats": "greenhouse",
+  "slug": "andurilindustries",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "Antora",
+  "ats": "greenhouse",
+  "slug": "antora",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "Applied Materials",
+  "ats": "workday",
+  "host": "amat.wd1.myworkdayjobs.com",
+  "tenant": "amat",
+  "site": "External",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "Apptronik",
+  "ats": "greenhouse",
+  "slug": "apptronik",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "Archer Aviation",
+  "ats": "greenhouse",
+  "slug": "archer56",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "Assured Guaranty",
+  "ats": "greenhouse",
+  "slug": "assuredguaranty",
+  "fields": [
+   "accounting-finance"
+  ]
+ },
+ {
+  "company": "Astranis",
+  "ats": "greenhouse",
+  "slug": "astranis",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "Baker Tilly",
+  "ats": "workday",
+  "host": "bakertilly.wd5.myworkdayjobs.com",
+  "tenant": "bakertilly",
+  "site": "BTCareers",
+  "fields": [
+   "accounting-finance"
+  ]
+ },
+ {
+  "company": "BD",
+  "ats": "workday",
+  "host": "bdx.wd1.myworkdayjobs.com",
+  "tenant": "bdx",
+  "site": "EXTERNAL_CAREER_SITE_USA",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "Blue Origin",
+  "ats": "workday",
+  "host": "blueorigin.wd5.myworkdayjobs.com",
+  "tenant": "blueorigin",
+  "site": "BlueOrigin",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "Boeing",
+  "ats": "workday",
+  "host": "boeing.wd1.myworkdayjobs.com",
+  "tenant": "boeing",
+  "site": "EXTERNAL_CAREERS",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "Bright Machines",
+  "ats": "lever",
+  "slug": "brightmachines",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "Cardinal Health",
+  "ats": "workday",
+  "host": "cardinalhealth.wd1.myworkdayjobs.com",
+  "tenant": "cardinalhealth",
+  "site": "EXT",
+  "fields": [
+   "mechanical-engineering",
+   "accounting-finance"
+  ]
+ },
+ {
+  "company": "Carrier",
+  "ats": "workday",
+  "host": "carrier.wd5.myworkdayjobs.com",
+  "tenant": "carrier",
+  "site": "jobs",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "Caterpillar",
+  "ats": "workday",
+  "host": "cat.wd5.myworkdayjobs.com",
+  "tenant": "cat",
+  "site": "CaterpillarCareers",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "Centene Corporation",
+  "ats": "workday",
+  "host": "centene.wd5.myworkdayjobs.com",
+  "tenant": "centene",
+  "site": "centene_external",
+  "fields": [
+   "accounting-finance"
+  ]
+ },
+ {
+  "company": "Chaos Industries",
+  "ats": "greenhouse",
+  "slug": "chaosindustries",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "ChargePoint",
+  "ats": "greenhouse",
+  "slug": "chargepoint",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "CIBC Bank USA",
+  "ats": "workday",
+  "host": "cibc.wd3.myworkdayjobs.com",
+  "tenant": "cibc",
+  "site": "campus",
+  "fields": [
+   "accounting-finance"
+  ]
+ },
+ {
+  "company": "CliftonLarsonAllen",
+  "ats": "workday",
+  "host": "cliftonlarsonallen.wd115.myworkdayjobs.com",
+  "tenant": "cliftonlarsonallen",
+  "site": "cla",
+  "fields": [
+   "accounting-finance"
+  ]
+ },
+ {
+  "company": "CNA",
+  "ats": "workday",
+  "host": "cna.wd1.myworkdayjobs.com",
+  "tenant": "cna",
+  "site": "CNA_Careers",
+  "fields": [
+   "accounting-finance"
+  ]
+ },
+ {
+  "company": "Commonwealth Fusion (alt)",
+  "ats": "lever",
+  "slug": "cfsenergy",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "Compass Lexecon",
+  "ats": "workday",
+  "host": "fticonsulting.wd108.myworkdayjobs.com",
+  "tenant": "fticonsulting",
+  "site": "CompassLexeconCareers",
+  "fields": [
+   "accounting-finance"
+  ]
+ },
+ {
+  "company": "COUNTRY Financial",
+  "ats": "workday",
+  "host": "countryfinancial.wd5.myworkdayjobs.com",
+  "tenant": "countryfinancial",
+  "site": "COUNTRYCorporateInternships",
+  "fields": [
+   "accounting-finance"
+  ]
+ },
+ {
+  "company": "D.A. Davidson Companies",
+  "ats": "lever",
+  "slug": "dadavidson",
+  "fields": [
+   "accounting-finance"
+  ]
+ },
+ {
+  "company": "Daimler Truck North America",
+  "ats": "workday",
+  "host": "dtna.wd5.myworkdayjobs.com",
+  "tenant": "dtna",
+  "site": "DTNA_external",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "Dexterity",
+  "ats": "lever",
+  "slug": "dexterity",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "Divergent",
+  "ats": "greenhouse",
+  "slug": "divergent",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "Dow",
+  "ats": "workday",
+  "host": "dow.wd1.myworkdayjobs.com",
+  "tenant": "dow",
+  "site": "ExternalCareers",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "Epirus",
+  "ats": "greenhouse",
+  "slug": "epirus",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "Exowatt",
+  "ats": "lever",
+  "slug": "exowatt",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "Federal Reserve Bank of Dallas",
+  "ats": "workday",
+  "host": "rb.wd5.myworkdayjobs.com",
+  "tenant": "rb",
+  "site": "FRS",
+  "fields": [
+   "accounting-finance"
+  ]
+ },
+ {
+  "company": "Federal Reserve Bank of Philadelphia",
+  "ats": "workday",
+  "host": "rb.wd5.myworkdayjobs.com",
+  "tenant": "rb",
+  "site": "frs",
+  "fields": [
+   "accounting-finance"
+  ]
+ },
+ {
+  "company": "Fervo Energy",
+  "ats": "greenhouse",
+  "slug": "fervoenergy",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "Fidelity Investments",
+  "ats": "workday",
+  "host": "fmr.wd1.myworkdayjobs.com",
+  "tenant": "fmr",
+  "site": "FidelityCareers",
+  "fields": [
+   "accounting-finance"
+  ]
+ },
+ {
+  "company": "Figure AI",
+  "ats": "greenhouse",
+  "slug": "figureai",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "Forbright Bank",
+  "ats": "lever",
+  "slug": "forbrightbank",
+  "fields": [
+   "accounting-finance"
+  ]
+ },
+ {
+  "company": "Formlabs",
+  "ats": "greenhouse",
+  "slug": "formlabs",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "GE Aerospace",
+  "ats": "workday",
+  "host": "geaerospace.wd5.myworkdayjobs.com",
+  "tenant": "geaerospace",
+  "site": "GE_ExternalSite",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "GE Vernova",
+  "ats": "workday",
+  "host": "gevernova.wd5.myworkdayjobs.com",
+  "tenant": "gevernova",
+  "site": "Vernova_ExternalSite",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "General Motors",
+  "ats": "workday",
+  "host": "generalmotors.wd5.myworkdayjobs.com",
+  "tenant": "generalmotors",
+  "site": "Careers_GM",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "GHJ",
+  "ats": "lever",
+  "slug": "ghj",
+  "fields": [
+   "accounting-finance"
+  ]
+ },
+ {
+  "company": "GlobalFoundries",
+  "ats": "workday",
+  "host": "globalfoundries.wd1.myworkdayjobs.com",
+  "tenant": "globalfoundries",
+  "site": "External",
+  "fields": [
+   "accounting-finance"
+  ]
+ },
+ {
+  "company": "Glydways",
+  "ats": "greenhouse",
+  "slug": "glydways",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "Guardian Life",
+  "ats": "workday",
+  "host": "guardianlife.wd5.myworkdayjobs.com",
+  "tenant": "guardianlife",
+  "site": "guardian-life-careers",
+  "fields": [
+   "accounting-finance"
+  ]
+ },
+ {
+  "company": "Guardian Life",
+  "ats": "workday",
+  "host": "guardianlife.wd5.myworkdayjobs.com",
+  "tenant": "guardianlife",
+  "site": "Guardian-Life-Careers",
+  "fields": [
+   "accounting-finance"
+  ]
+ },
+ {
+  "company": "Harbinger",
+  "ats": "greenhouse",
+  "slug": "harbingermotors",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "HCVT",
+  "ats": "lever",
+  "slug": "hcvt",
+  "fields": [
+   "accounting-finance"
+  ]
+ },
+ {
+  "company": "Hermeus",
+  "ats": "lever",
+  "slug": "hermeus",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "HP",
+  "ats": "workday",
+  "host": "hp.wd5.myworkdayjobs.com",
+  "tenant": "hp",
+  "site": "ExternalCareerSite",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "Huntington Bank",
+  "ats": "workday",
+  "host": "huntington.wd12.myworkdayjobs.com",
+  "tenant": "huntington",
+  "site": "HNBcareers",
+  "fields": [
+   "accounting-finance"
+  ]
+ },
+ {
+  "company": "Intel",
+  "ats": "workday",
+  "host": "intel.wd1.myworkdayjobs.com",
+  "tenant": "intel",
+  "site": "External",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "Inversion Space",
+  "ats": "greenhouse",
+  "slug": "inversionspace",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "Invesco",
+  "ats": "workday",
+  "host": "invesco.wd1.myworkdayjobs.com",
+  "tenant": "invesco",
+  "site": "ivz",
+  "fields": [
+   "accounting-finance"
+  ]
+ },
+ {
+  "company": "JENSEN HUGHES",
+  "ats": "greenhouse",
+  "slug": "jensenhughes",
+  "fields": [
+   "accounting-finance"
+  ]
+ },
+ {
+  "company": "JetZero",
+  "ats": "greenhouse",
+  "slug": "jetzero",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "Johnson & Johnson",
+  "ats": "workday",
+  "host": "jj.wd5.myworkdayjobs.com",
+  "tenant": "jj",
+  "site": "JJ",
+  "fields": [
+   "mechanical-engineering",
+   "accounting-finance"
+  ]
+ },
+ {
+  "company": "Kairos Power",
+  "ats": "greenhouse",
+  "slug": "kairospower",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "Keeley Companies",
+  "ats": "greenhouse",
+  "slug": "keeleyconstruction",
+  "fields": [
+   "accounting-finance"
+  ]
+ },
+ {
+  "company": "KLA",
+  "ats": "workday",
+  "host": "kla.wd1.myworkdayjobs.com",
+  "tenant": "kla",
+  "site": "Search",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "Kodiak",
+  "ats": "greenhouse",
+  "slug": "kodiak",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "Leidos",
+  "ats": "workday",
+  "host": "leidos.wd5.myworkdayjobs.com",
+  "tenant": "leidos",
+  "site": "External",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "Life Fitness / Hammer Strength",
+  "ats": "workday",
+  "host": "lifefitness.wd1.myworkdayjobs.com",
+  "tenant": "lifefitness",
+  "site": "searchlfn",
+  "fields": [
+   "accounting-finance"
+  ]
+ },
+ {
+  "company": "Locus Robotics",
+  "ats": "greenhouse",
+  "slug": "locusrobotics",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "Loft Orbital",
+  "ats": "lever",
+  "slug": "loftorbital",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "LSEG (London Stock Exchange Group)",
+  "ats": "workday",
+  "host": "lseg.wd3.myworkdayjobs.com",
+  "tenant": "lseg",
+  "site": "graduate_careers",
+  "fields": [
+   "accounting-finance"
+  ]
+ },
+ {
+  "company": "Lucid Motors",
+  "ats": "greenhouse",
+  "slug": "lucidmotors",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "M&T Bank",
+  "ats": "workday",
+  "host": "mtb.wd5.myworkdayjobs.com",
+  "tenant": "mtb",
+  "site": "Campus",
+  "fields": [
+   "accounting-finance"
+  ]
+ },
+ {
+  "company": "Mach Industries",
+  "ats": "greenhouse",
+  "slug": "machindustries",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "Markforged",
+  "ats": "greenhouse",
+  "slug": "markforged",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "McKesson",
+  "ats": "workday",
+  "host": "mckesson.wd3.myworkdayjobs.com",
+  "tenant": "mckesson",
+  "site": "External_Careers",
+  "fields": [
+   "accounting-finance"
+  ]
+ },
+ {
+  "company": "Medline",
+  "ats": "workday",
+  "host": "medline.wd5.myworkdayjobs.com",
+  "tenant": "medline",
+  "site": "Medline",
+  "fields": [
+   "accounting-finance"
+  ]
+ },
+ {
+  "company": "Medtronic",
+  "ats": "workday",
+  "host": "medtronic.wd1.myworkdayjobs.com",
+  "tenant": "medtronic",
+  "site": "MedtronicCareers",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "MFS Investment Management",
+  "ats": "workday",
+  "host": "mfs.wd1.myworkdayjobs.com",
+  "tenant": "mfs",
+  "site": "mfs-careers",
+  "fields": [
+   "accounting-finance"
+  ]
+ },
+ {
+  "company": "MFS Investment Management",
+  "ats": "workday",
+  "host": "mfs.wd1.myworkdayjobs.com",
+  "tenant": "mfs",
+  "site": "MFS-Careers",
+  "fields": [
+   "accounting-finance"
+  ]
+ },
+ {
+  "company": "Micron",
+  "ats": "workday",
+  "host": "micron.wd1.myworkdayjobs.com",
+  "tenant": "micron",
+  "site": "External",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "Moog",
+  "ats": "workday",
+  "host": "moog.wd5.myworkdayjobs.com",
+  "tenant": "moog",
+  "site": "moog_external_career_site",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "Mosaic",
+  "ats": "workday",
+  "host": "mosaic.wd5.myworkdayjobs.com",
+  "tenant": "mosaic",
+  "site": "mosaic",
+  "fields": [
+   "accounting-finance"
+  ]
+ },
+ {
+  "company": "Muon Space",
+  "ats": "greenhouse",
+  "slug": "muonspace",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "National Life Group",
+  "ats": "greenhouse",
+  "slug": "nationallifeinsurancecompany",
+  "fields": [
+   "accounting-finance"
+  ]
+ },
+ {
+  "company": "Nationwide",
+  "ats": "workday",
+  "host": "nationwide.wd1.myworkdayjobs.com",
+  "tenant": "nationwide",
+  "site": "Nationwide_Career",
+  "fields": [
+   "accounting-finance"
+  ]
+ },
+ {
+  "company": "Neuralink",
+  "ats": "greenhouse",
+  "slug": "neuralink",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "New York Presbyterian Hospital",
+  "ats": "workday",
+  "host": "nyp.wd1.myworkdayjobs.com",
+  "tenant": "nyp",
+  "site": "nypcareers",
+  "fields": [
+   "accounting-finance"
+  ]
+ },
+ {
+  "company": "Northrop Grumman",
+  "ats": "workday",
+  "host": "ngc.wd1.myworkdayjobs.com",
+  "tenant": "ngc",
+  "site": "Northrop_Grumman_External_Site",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "Nuro",
+  "ats": "greenhouse",
+  "slug": "nuro",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "NVIDIA",
+  "ats": "workday",
+  "host": "nvidia.wd5.myworkdayjobs.com",
+  "tenant": "nvidia",
+  "site": "NVIDIAExternalCareerSite",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "NYS Teachers' Retirement System",
+  "ats": "workday",
+  "host": "nystrs.wd12.myworkdayjobs.com",
+  "tenant": "nystrs",
+  "site": "NYSTRS_Careers",
+  "fields": [
+   "accounting-finance"
+  ]
+ },
+ {
+  "company": "Oklo",
+  "ats": "greenhouse",
+  "slug": "oklo",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "OneMain Financial",
+  "ats": "workday",
+  "host": "myhrhome.wd1.myworkdayjobs.com",
+  "tenant": "myhrhome",
+  "site": "OneMainCareers",
+  "fields": [
+   "accounting-finance"
+  ]
+ },
+ {
+  "company": "Options Clearing Corporation",
+  "ats": "workday",
+  "host": "theocc.wd5.myworkdayjobs.com",
+  "tenant": "theocc",
+  "site": "careers",
+  "fields": [
+   "accounting-finance"
+  ]
+ },
+ {
+  "company": "Oshkosh",
+  "ats": "workday",
+  "host": "oshkoshcorporation.wd5.myworkdayjobs.com",
+  "tenant": "oshkoshcorporation",
+  "site": "Oshkosh",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "Otis",
+  "ats": "workday",
+  "host": "otis.wd504.myworkdayjobs.com",
+  "tenant": "otis",
+  "site": "REC_Ext_Gateway",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "Our Next Energy",
+  "ats": "greenhouse",
+  "slug": "onenergy",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "Oura",
+  "ats": "greenhouse",
+  "slug": "oura",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "Pacific Fusion",
+  "ats": "greenhouse",
+  "slug": "pacificfusion",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "Path Robotics",
+  "ats": "greenhouse",
+  "slug": "pathrobotics",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "Peloton",
+  "ats": "greenhouse",
+  "slug": "peloton",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "Plains All American Pipeline",
+  "ats": "workday",
+  "host": "plains.wd1.myworkdayjobs.com",
+  "tenant": "plains",
+  "site": "Plains",
+  "fields": [
+   "accounting-finance"
+  ]
+ },
+ {
+  "company": "Planet",
+  "ats": "greenhouse",
+  "slug": "planetlabs",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "PNC",
+  "ats": "workday",
+  "host": "pnc.wd5.myworkdayjobs.com",
+  "tenant": "pnc",
+  "site": "External",
+  "fields": [
+   "accounting-finance"
+  ]
+ },
+ {
+  "company": "Polaris Inc.",
+  "ats": "workday",
+  "host": "polaris.wd5.myworkdayjobs.com",
+  "tenant": "polaris",
+  "site": "PolarisJobs",
+  "fields": [
+   "mechanical-engineering",
+   "accounting-finance"
+  ]
+ },
+ {
+  "company": "PwC",
+  "ats": "workday",
+  "host": "pwc.wd3.myworkdayjobs.com",
+  "tenant": "pwc",
+  "site": "US_Entry_Level_Careers",
+  "fields": [
+   "accounting-finance"
+  ]
+ },
+ {
+  "company": "Quaise",
+  "ats": "greenhouse",
+  "slug": "quaise",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "RCLCO",
+  "ats": "greenhouse",
+  "slug": "rclco",
+  "fields": [
+   "accounting-finance"
+  ]
+ },
+ {
+  "company": "Redwood Materials",
+  "ats": "greenhouse",
+  "slug": "redwoodmaterials",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "Relativity Space",
+  "ats": "greenhouse",
+  "slug": "relativity",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "Rocket Lab",
+  "ats": "greenhouse",
+  "slug": "rocketlab",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "Rockwell Automation",
+  "ats": "workday",
+  "host": "rockwellautomation.wd1.myworkdayjobs.com",
+  "tenant": "rockwellautomation",
+  "site": "External_Rockwell_Automation",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "RSM",
+  "ats": "workday",
+  "host": "rsm.wd1.myworkdayjobs.com",
+  "tenant": "rsm",
+  "site": "RSMCareers",
+  "fields": [
+   "accounting-finance"
+  ]
+ },
+ {
+  "company": "RTX",
+  "ats": "workday",
+  "host": "globalhr.wd5.myworkdayjobs.com",
+  "tenant": "globalhr",
+  "site": "REC_RTX_Ext_Gateway",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "Shield AI",
+  "ats": "lever",
+  "slug": "shieldai",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "Sila",
+  "ats": "lever",
+  "slug": "sila",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "Slate Auto",
+  "ats": "lever",
+  "slug": "slate",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "South Jersey Industries",
+  "ats": "workday",
+  "host": "sjindustries.wd1.myworkdayjobs.com",
+  "tenant": "sjindustries",
+  "site": "sji",
+  "fields": [
+   "accounting-finance"
+  ]
+ },
+ {
+  "company": "SouthState Bank",
+  "ats": "workday",
+  "host": "southstatebank.wd5.myworkdayjobs.com",
+  "tenant": "southstatebank",
+  "site": "external",
+  "fields": [
+   "accounting-finance"
+  ]
+ },
+ {
+  "company": "SpaceX",
+  "ats": "greenhouse",
+  "slug": "spacex",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "Spire",
+  "ats": "greenhouse",
+  "slug": "spire",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "Stryker",
+  "ats": "workday",
+  "host": "stryker.wd1.myworkdayjobs.com",
+  "tenant": "stryker",
+  "site": "StrykerCareers",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "Target",
+  "ats": "workday",
+  "host": "target.wd5.myworkdayjobs.com",
+  "tenant": "target",
+  "site": "targetcareers",
+  "fields": [
+   "accounting-finance"
+  ]
+ },
+ {
+  "company": "The Brattle Group",
+  "ats": "greenhouse",
+  "slug": "thebrattlegroup",
+  "fields": [
+   "accounting-finance"
+  ]
+ },
+ {
+  "company": "Thrivent",
+  "ats": "workday",
+  "host": "thrivent.wd5.myworkdayjobs.com",
+  "tenant": "thrivent",
+  "site": "External",
+  "fields": [
+   "accounting-finance"
+  ]
+ },
+ {
+  "company": "Toyota North America",
+  "ats": "workday",
+  "host": "toyota.wd503.myworkdayjobs.com",
+  "tenant": "toyota",
+  "site": "TMNA",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "Trane Technologies",
+  "ats": "workday",
+  "host": "tranetechnologies.wd12.myworkdayjobs.com",
+  "tenant": "tranetechnologies",
+  "site": "Trane_Technologies_Careers",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "Ursa Major",
+  "ats": "greenhouse",
+  "slug": "ursamajor",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "Varda Space",
+  "ats": "greenhouse",
+  "slug": "vardaspace",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "Vast",
+  "ats": "greenhouse",
+  "slug": "vast",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "Voya Financial",
+  "ats": "workday",
+  "host": "godirect.wd5.myworkdayjobs.com",
+  "tenant": "godirect",
+  "site": "voya_jobs",
+  "fields": [
+   "accounting-finance"
+  ]
+ },
+ {
+  "company": "Waymo",
+  "ats": "greenhouse",
+  "slug": "waymo",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "Whoop",
+  "ats": "lever",
+  "slug": "whoop",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "Woodward",
+  "ats": "workday",
+  "host": "woodward.wd5.myworkdayjobs.com",
+  "tenant": "woodward",
+  "site": "woodward",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "Xometry",
+  "ats": "greenhouse",
+  "slug": "xometry",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "Zipline",
+  "ats": "greenhouse",
+  "slug": "flyzipline",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ },
+ {
+  "company": "Zoox",
+  "ats": "lever",
+  "slug": "zoox",
+  "fields": [
+   "mechanical-engineering"
+  ]
+ }
+]

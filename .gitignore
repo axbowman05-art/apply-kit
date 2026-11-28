@@ -1,0 +1,13 @@
+node_modules/
+dist/
+*.log
+test/fixtures/pages/private/
+.superpowers/
+test/fixtures/resumes/private/
+dist/
+
+# Personal build notes: kept on disk, never published
+docs/internal/
+HANDOFF*.md
+WORK.md
+CLAUDE.md

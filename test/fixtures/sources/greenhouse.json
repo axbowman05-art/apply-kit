@@ -1,0 +1,103 @@
+{
+ "jobs": [
+  {
+   "absolute_url": "https://boards.greenhouse.io/spacex/jobs/8643277002?gh_jid=8643277002",
+   "id": 8643277002,
+   "title": "Accountant",
+   "location": {
+    "name": "Hawthorne, CA"
+   },
+   "first_published": "2026-07-21T19:49:28-04:00",
+   "updated_at": "2026-11-20T17:06:05-05:00",
+   "application_deadline": null,
+   "metadata": [
+    {
+     "id": 4010460002,
+     "name": "Employment Type",
+     "value": "Regular",
+     "value_type": "single_select"
+    },
+    {
+     "id": 4026103002,
+     "name": "Discipline",
+     "value": "Corporate - Finance & Accounting",
+     "value_type": "single_select"
+    },
+    {
+     "id": 28070425002,
+     "name": "Program",
+     "value": [
+      "Corporate"
+     ],
+     "value_type": "multi_select"
+    }
+   ]
+  },
+  {
+   "absolute_url": "https://boards.greenhouse.io/spacex/jobs/8786430002?gh_jid=8786430002",
+   "id": 8786430002,
+   "title": "Accountant, SI Operations",
+   "location": {
+    "name": "Palo Alto, CA"
+   },
+   "first_published": "2026-09-09T17:28:46-04:00",
+   "updated_at": "2026-11-20T17:06:05-05:00",
+   "application_deadline": "2026-12-15",
+   "metadata": [
+    {
+     "id": 4010460002,
+     "name": "Employment Type",
+     "value": "Regular",
+     "value_type": "single_select"
+    },
+    {
+     "id": 4026103002,
+     "name": "Discipline",
+     "value": "Corporate - Finance & Accounting",
+     "value_type": "single_select"
+    },
+    {
+     "id": 28070425002,
+     "name": "Program",
+     "value": [
+      "Corporate"
+     ],
+     "value_type": "multi_select"
+    }
+   ]
+  },
+  {
+   "absolute_url": "https://boards.greenhouse.io/spacex/jobs/8934419002?gh_jid=8934419002",
+   "id": 8934419002,
+   "title": "Account Executive, Geo Enterprise",
+   "location": {
+    "name": "Austin, TX"
+   },
+   "first_published": "2026-11-18T22:40:11-05:00",
+   "updated_at": "2026-11-20T17:06:05-05:00",
+   "application_deadline": null,
+   "metadata": [
+    {
+     "id": 4010460002,
+     "name": "Employment Type",
+     "value": "Regular",
+     "value_type": "single_select"
+    },
+    {
+     "id": 4026103002,
+     "name": "Discipline",
+     "value": "Go To Market - Sales",
+     "value_type": "single_select"
+    },
+    {
+     "id": 28070425002,
+     "name": "Program",
+     "value": [
+      "SpaceXSI"
+     ],
+     "value_type": "multi_select"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+appId: com.applykit.app
+productName: Apply Kit
+directories:
+  output: dist
+files:
+  - src/**
+  - data/**
+  - package.json
+  - "!**/*.test.js"
+afterPack: scripts/after-pack.js
+asarUnpack:
+  - node_modules/playwright-core/**
+  - node_modules/pdfjs-dist/**
+win:
+  target: nsis
+  icon: build/icon.ico
+  signAndEditExecutable: false  # unsigned build; avoids winCodeSign (its archive has macOS symlinks Windows cannot extract without Developer Mode)
+  artifactName: Apply-Kit-Setup-${version}.${ext}
+nsis:
+  oneClick: true
+  installerIcon: build/icon.ico
+  uninstallerIcon: build/icon.ico
+  perMachine: false
+mac:
+  target: [dmg, zip]
+  icon: build/icon.png
+  category: public.app-category.productivity
+  artifactName: Apply-Kit-${version}-mac.${ext}
+publish:
+  provider: github
+  owner: axbowman05-art
+  repo: apply-kit
+  releaseType: release  # default is "draft", which the auto-updater and /releases/latest never see

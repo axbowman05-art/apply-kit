@@ -1,0 +1,43 @@
+# Builds the Windows installer and the Mac app when a version tag (v*) is pushed, and attaches both to the
+# GitHub Release. Mac builds are unsigned (see docs/install-guide.md).
+name: release
+on:
+  push:
+    tags: ['v*']
+permissions:
+  contents: read
+jobs:
+  # Nothing is published unless the test suite passes (it has only been run on Windows so far).
+  test:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci
+      - run: npm test
+  build:
+    needs: test
+    permissions:
+      contents: write # electron-builder uploads the installers to the GitHub Release
+    strategy:
+      matrix:
+        os: [windows-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false # the build never pushes; only electron-builder publishes, via GH_TOKEN
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci
+      # On Windows, CI turns electron-builder's own exe editing back on (GitHub's runners can extract the
+      # winCodeSign archive), so the released .exe gets the app icon. Local builds keep it off; see after-pack.js.
+      - run: npx electron-builder --publish always ${{ matrix.os == 'macos-latest' && '--mac' || '--win -c.win.signAndEditExecutable=true' }}
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          CSC_IDENTITY_AUTO_DISCOVERY: 'false'

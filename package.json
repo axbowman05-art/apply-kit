@@ -1,0 +1,34 @@
+{
+  "name": "apply-kit",
+  "version": "0.1.0",
+  "description": "Fills job applications up to the Submit button. Runs on your own computer.",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "test": "node --test --test-reporter=dot \"test/**/*.test.js\"",
+    "start": "electron .",
+    "dist:win": "electron-builder --win --publish never",
+    "dist:mac": "electron-builder --mac --publish never",
+    "release": "electron-builder --win --publish always"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "electron-updater": "6.8.11",
+    "pdfjs-dist": "4.10.38",
+    "playwright-core": "1.49.1"
+  },
+  "devDependencies": {
+    "electron": "33.2.1",
+    "electron-builder": "25.1.8"
+  },
+  "main": "src/main/main.js",
+  "productName": "Apply Kit",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/axbowman05-art/apply-kit.git"
+  },
+  "author": "Apply Kit",
+  "feedback": {
+    "email": "axbowman05@gmail.com"
+  }
+}
