@@ -24,6 +24,7 @@ jobs:
     permissions:
       contents: write # electron-builder uploads the installers to the GitHub Release
     strategy:
+      fail-fast: false # a Windows failure shouldn't cancel the Mac build (and vice versa)
       matrix:
         os: [windows-latest, macos-latest]
     runs-on: ${{ matrix.os }}
@@ -37,7 +38,7 @@ jobs:
       - run: npm ci
       # On Windows, CI turns electron-builder's own exe editing back on (GitHub's runners can extract the
       # winCodeSign archive), so the released .exe gets the app icon. Local builds keep it off; see after-pack.js.
-      - run: npx electron-builder --publish always ${{ matrix.os == 'macos-latest' && '--mac' || '--win -c.win.signAndEditExecutable=true' }}
+      - run: npx electron-builder --publish always ${{ matrix.os == 'macos-latest' && '--mac' || '--win --config.win.signAndEditExecutable=true' }}
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           CSC_IDENTITY_AUTO_DISCOVERY: 'false'
